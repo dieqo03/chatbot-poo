@@ -1,0 +1,2 @@
+# El chatbot usa solo la biblioteca estándar de Python (json, urllib, wsgiref…).
+# Este archivo existe porque Render ejecuta "pip install -r requirements.txt" al construir.

@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asistente de compras · Objetual Diseño</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  /* Colores y formas tomados de la configuración del tema "Objetual Diseño (oficial)" */
+  :root {
+    --fondo: #faf7f2;          /* color_palette.background */
+    --texto: #352d28;          /* color_palette.foreground */
+    --salvia: #64745f;         /* color_palette.color1 · botón principal */
+    --beige: #e8ded1;          /* color_palette.color2 · botón secundario y bordes */
+    --tarjeta: #fffdf9;
+    --suave: #f2ece3;
+    --agotado: #eef1ea;        /* badge_sold_out_background_color */
+    --texto-suave: rgb(53 45 40 / 0.68);
+    --radio-boton: 12px;       /* button_border_radius_primary */
+    --radio-popover: 14px;     /* popover_border_radius */
+    --radio-tarjeta: 4px;      /* card_corner_radius */
+    --radio-input: 4px;        /* inputs_border_radius */
+    --serif: "Playfair Display", Georgia, "Times New Roman", serif;   /* fuente de títulos */
+    --sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; /* fuente de cuerpo */
+  }
+  * { box-sizing: border-box; }
+  html { height: 100%; }
+  body { min-height: 100%; }
+  body {
+    margin: 0; background: var(--fondo); color: var(--texto);
+    font-family: var(--sans); font-size: 16px; line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  button, input { font: inherit; color: inherit; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--salvia); outline-offset: 2px; }
+
+  /* ---------- Encabezado (igual que el de la tienda) ---------- */
+  /* ---------- Modo compacto (dentro de la ventana flotante de la tienda: ?modo=compacto) ---------- */
+  .compacto .anuncio, .compacto .chat__cabecera, .compacto .nota { display: none; }
+  .compacto .logo { height: 30px; }
+  .compacto .encabezado__fila { padding: 6px 12px; }
+  .compacto .contenedor { padding: 0 12px; }
+  .aviso-despertar { font-size: 14px; color: var(--texto-suave); }
+
+  .anuncio {
+    text-align: center; font-family: var(--serif); font-style: italic; font-size: 14px;
+    letter-spacing: .04em; padding: 10px 16px; border-bottom: 1px solid var(--beige);
+  }
+  .encabezado {
+    position: sticky; top: 0; z-index: 20; background: var(--fondo);
+    border-bottom: 1px solid var(--beige);
+  }
+  .encabezado__fila {
+    max-width: 1180px; margin: 0 auto; padding: 10px 16px;
+    display: flex; align-items: center; gap: 16px;
+  }
+  .logo { height: 40px; width: auto; display: block; }
+  .logo-texto { font-family: var(--serif); font-size: 22px; }
+  .encabezado__titulo { font-size: 14px; color: var(--texto-suave); }
+  .encabezado__acciones { margin-left: auto; display: flex; gap: 6px; align-items: center; }
+  .boton-icono {
+    position: relative; min-width: 44px; height: 44px; padding: 0 10px; border: 0;
+    background: transparent; border-radius: var(--radio-boton); cursor: pointer;
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px; font-size: 14px;
+  }
+  .boton-icono:hover { background: var(--suave); }
+  .boton-icono svg { width: 22px; height: 22px; }
+  .burbuja-contador {
+    position: absolute; top: 4px; right: 2px; min-width: 18px; height: 18px; padding: 0 5px;
+    border-radius: 100px; background: var(--texto); color: var(--fondo);
+    font-size: 11px; font-weight: 600; line-height: 18px; text-align: center;
+  }
+  .burbuja-contador[hidden] { display: none; }
+
+  /* ---------- Distribución ---------- */
+  .contenedor {
+    max-width: 1180px; margin: 0 auto; padding: 0 16px;
+    display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px;
+  }
+  @media (min-width: 960px) {
+    .contenedor { grid-template-columns: minmax(0, 1fr) 340px; }
+    .boton-carrito-movil { display: none !important; }
+  }
+
+  /* ---------- Chat ---------- */
+  .chat { display: flex; flex-direction: column; min-height: calc(100dvh - 120px); }
+  .chat__cabecera { padding: 32px 0 8px; }
+  .chat__cabecera h1 {
+    font-family: var(--serif); font-weight: 400; font-size: clamp(28px, 5vw, 40px);
+    line-height: 1.15; margin: 0 0 6px;
+  }
+  .chat__cabecera p { margin: 0; color: var(--texto-suave); font-size: 15px; }
+
+  .mensajes { flex: 1; display: flex; flex-direction: column; gap: 18px; padding: 20px 0 12px; }
+  .mensaje { display: flex; gap: 10px; align-items: flex-start; max-width: 100%; }
+  .mensaje--cliente { justify-content: flex-end; }
+  .avatar {
+    flex: none; width: 34px; height: 34px; border-radius: 100px; background: var(--salvia);
+    color: var(--fondo); font-family: var(--serif); font-size: 18px;
+    display: grid; place-items: center;
+  }
+  .mensaje__cuerpo { min-width: 0; max-width: min(640px, 100%); display: flex; flex-direction: column; gap: 10px; }
+  .mensaje--bot .mensaje__cuerpo { flex: 1; }
+  .mensaje--bot .burbuja { align-self: flex-start; }
+  .burbuja {
+    background: var(--tarjeta); border: 1px solid var(--beige); border-radius: var(--radio-popover);
+    border-top-left-radius: 4px; padding: 12px 16px; font-size: 15px; overflow-wrap: anywhere;
+  }
+  .mensaje--cliente .burbuja {
+    background: var(--salvia); color: var(--fondo); border-color: var(--salvia);
+    border-radius: var(--radio-popover); border-top-right-radius: 4px;
+  }
+  .burbuja p { margin: 0; }
+  .burbuja p + p, .burbuja p + ul, .burbuja ul + p { margin-top: 6px; }
+  .burbuja ul { margin: 0; padding-left: 18px; }
+  .burbuja .sangria { padding-left: 14px; color: var(--texto-suave); }
+  .burbuja .destacado { font-weight: 600; }
+  .burbuja .descuento { color: var(--salvia); font-weight: 500; }
+  .burbuja a { color: var(--salvia); }
+
+  .escribiendo span {
+    display: inline-block; width: 7px; height: 7px; margin: 0 2px; border-radius: 50%;
+    background: var(--salvia); opacity: .35; animation: punto 1.2s infinite ease-in-out;
+  }
+  .escribiendo span:nth-child(2) { animation-delay: .15s; }
+  .escribiendo span:nth-child(3) { animation-delay: .3s; }
+  @keyframes punto { 0%, 80%, 100% { opacity: .35; transform: none; } 40% { opacity: 1; transform: translateY(-3px); } }
+
+  /* ---------- Tarjetas de producto ---------- */
+  .tarjetas { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+  .tarjeta {
+    background: var(--tarjeta); border: 1px solid var(--beige); border-radius: var(--radio-tarjeta);
+    overflow: hidden; display: flex; flex-direction: column;
+  }
+  .tarjeta__imagen { position: relative; aspect-ratio: 4 / 5; background: var(--suave); }
+  .tarjeta__imagen img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .tarjeta__marcador {
+    position: absolute; inset: 0; display: grid; place-items: center; padding: 8px;
+    font-family: var(--serif); font-style: italic; color: var(--texto-suave); text-align: center;
+  }
+  .insignia {
+    position: absolute; top: 8px; right: 8px; padding: 3px 10px; border-radius: 100px;
+    background: var(--agotado); font-size: 12px; font-weight: 500;
+  }
+  .tarjeta__cuerpo { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+  .tarjeta__nombre { font-size: 14px; line-height: 1.35; margin: 0; }
+  .tarjeta__precio { font-size: 14px; font-weight: 600; margin: 0; }
+  .tarjeta__acciones { margin-top: auto; padding-top: 8px; display: flex; gap: 6px; }
+
+  .boton {
+    border-radius: var(--radio-boton); cursor: pointer; min-height: 40px; padding: 8px 14px;
+    font-size: 14px; font-weight: 500; text-decoration: none; display: inline-flex;
+    align-items: center; justify-content: center; transition: filter .15s, background .15s;
+  }
+  .boton--principal { background: var(--salvia); color: var(--fondo); border: 0; }
+  .boton--principal:hover { filter: brightness(1.08); }
+  .boton--secundario { background: var(--beige); color: var(--texto); border: 1px solid var(--salvia); }
+  .boton--secundario:hover { background: #e1d5c5; }
+  .boton:disabled { opacity: .5; cursor: not-allowed; filter: none; }
+  .tarjeta .boton { flex: 1; padding: 6px 8px; min-height: 36px; font-size: 13px; }
+
+  /* ---------- Respuestas rápidas y entrada ---------- */
+  .zona-entrada {
+    position: sticky; bottom: 0; background: linear-gradient(to bottom, rgb(250 247 242 / 0), var(--fondo) 18px);
+    padding: 18px 0 16px;
+  }
+  .chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 10px; scrollbar-width: none; }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip {
+    flex: none; white-space: nowrap; min-height: 40px; padding: 8px 14px; cursor: pointer;
+    background: var(--beige); border: 1px solid var(--salvia); border-radius: var(--radio-boton);
+    font-size: 14px;
+  }
+  .chip:hover { background: #e1d5c5; }
+  .formulario { display: flex; gap: 8px; }
+  .formulario input {
+    flex: 1; min-width: 0; height: 48px; padding: 0 14px; background: var(--fondo);
+    border: 1px solid var(--salvia); border-radius: var(--radio-input); font-size: 16px;
+  }
+  .formulario input::placeholder { color: var(--texto-suave); }
+  .formulario .boton { height: 48px; padding: 0 18px; }
+  .nota { font-size: 12px; color: var(--texto-suave); margin: 8px 0 0; text-align: center; }
+
+  /* ---------- Carrito ---------- */
+  .carrito {
+    align-self: start; position: sticky; top: 84px; margin-top: 32px;
+    background: var(--tarjeta); border: 1px solid var(--beige); border-radius: var(--radio-popover);
+    padding: 20px;
+  }
+  .carrito h2 { font-family: var(--serif); font-weight: 400; font-size: 24px; margin: 0 0 14px; display: flex; align-items: center; gap: 8px; }
+  .carrito h2 small { font-family: var(--sans); font-size: 13px; color: var(--texto-suave); }
+  .carrito__cerrar { display: none; margin-left: auto; }
+  .carrito__vacio { color: var(--texto-suave); font-size: 14px; margin: 0; }
+  .carrito__lista { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+  .carrito__item { display: grid; grid-template-columns: 48px 1fr auto; gap: 10px; align-items: center; font-size: 14px; }
+  .carrito__miniatura { width: 48px; height: 60px; border-radius: var(--radio-tarjeta); background: var(--suave); object-fit: cover; }
+  .carrito__item p { margin: 0; line-height: 1.3; }
+  .carrito__item small { color: var(--texto-suave); }
+  .carrito__totales { border-top: 1px solid var(--beige); margin-top: 16px; padding-top: 12px; font-size: 14px; }
+  .fila { display: flex; justify-content: space-between; gap: 12px; padding: 2px 0; }
+  .fila--descuento { color: var(--salvia); }
+  .fila--total { font-weight: 600; font-size: 16px; padding-top: 6px; }
+  .codigo {
+    display: inline-block; margin-top: 10px; padding: 4px 12px; border-radius: 100px;
+    background: var(--agotado); font-size: 13px; font-weight: 500;
+  }
+  .carrito .boton { width: 100%; margin-top: 16px; }
+
+  @media (max-width: 959px) {
+    .carrito {
+      position: fixed; top: 0; right: 0; bottom: 0; z-index: 40; margin: 0; width: min(360px, 92vw);
+      align-self: stretch; height: 100dvh;
+      border-radius: 0; border-width: 0 0 0 1px; overflow-y: auto;
+      transform: translateX(100%); transition: transform .25s ease; visibility: hidden;
+    }
+    .carrito.abierto { transform: none; visibility: visible; }
+    .carrito__cerrar { display: inline-flex; }
+    .velo { position: fixed; inset: 0; z-index: 30; background: rgb(53 45 40 / .35); }
+    .velo[hidden] { display: none; }
+    .encabezado__titulo { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  }
+  .boton-canje { display:inline-block; margin:6px 0 2px; padding:10px 18px; border-radius:12px;
+    background:var(--salvia, #64745f); color:#faf7f2 !important; text-decoration:none !important;
+    font-weight:600; }
+  .boton-canje:hover { filter:brightness(1.08); }
+  .fila--envio { font-size: .85rem; color: var(--salvia, #64745f); }
+</style>
+</head>
+<body>
+  <div class="anuncio">Asistente de compras</div>
+
+  <header class="encabezado">
+    <div class="encabezado__fila">
+      <img class="logo" src="https://cdn.shopify.com/s/files/1/0836/9412/5311/files/objetual_diseno_logo_transparente.png?v=1791505796&width=240"
+           alt="Objetual Diseño" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo-texto',textContent:'Objetual Diseño'}))">
+      <span class="encabezado__titulo">Ropa de cama para el hogar</span>
+      <div class="encabezado__acciones">
+        <button class="boton-icono" id="reiniciar" type="button" title="Empezar una conversación nueva">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg>
+          <span>Reiniciar</span>
+        </button>
+        <button class="boton-icono boton-carrito-movil" id="abrir-carrito" type="button" aria-label="Ver carrito">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="burbuja-contador" id="contador" hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="contenedor">
+    <main class="chat">
+      <div class="chat__cabecera">
+        <h1>¿En qué te ayudo hoy?</h1>
+        <p>Pregúntame por precios, stock o recomendaciones según tu presupuesto y la temporada.</p>
+      </div>
+
+      <div class="mensajes" id="mensajes" aria-live="polite"></div>
+
+      <div class="zona-entrada">
+        <div class="chips" id="chips" aria-label="Respuestas rápidas"></div>
+        <form class="formulario" id="formulario" autocomplete="off">
+          <label for="entrada" class="visualmente-oculto" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Escribe tu mensaje</label>
+          <input id="entrada" type="text" maxlength="500" placeholder="Escribe tu pregunta…">
+          <button class="boton boton--principal" type="submit" id="enviar">Enviar</button>
+        </form>
+        <p class="nota">Prototipo de prueba · los pedidos se completan en la tienda</p>
+      </div>
+    </main>
+
+    <aside class="carrito" id="carrito" aria-label="Tu carrito">
+      <h2>Tu carrito <small id="unidades"></small>
+        <button class="boton-icono carrito__cerrar" id="cerrar-carrito" type="button" aria-label="Cerrar carrito">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </h2>
+      <div id="contenido-carrito"></div>
+      <a class="boton boton--secundario" href="https://qk1nt0-pt.myshopify.com" target="_blank" rel="noopener">Ir a la tienda</a>
+    </aside>
+  </div>
+  <div class="velo" id="velo" hidden></div>
+
+<script>
+  const $ = (id) => document.getElementById(id);
+  const mensajes = $("mensajes"), chips = $("chips"), entrada = $("entrada"), enviar = $("enviar");
+  let sesion = null, ocupado = false;
+  const compacto = new URLSearchParams(location.search).get("modo") === "compacto";
+  if (compacto) document.documentElement.classList.add("compacto");
+  // Dentro de la ventana flotante de la tienda, los enlaces se abren en la misma pestaña de la tienda
+  const destino = compacto ? "_top" : "_blank";
+  // La conversación se recuerda mientras la pestaña esté abierta (por ejemplo, al cambiar de página en la
+  // tienda, la ventana flotante se recarga). Si el navegador no permite guardar, simplemente no se recuerda.
+  const guardar = (clave, valor) => { try { sessionStorage.setItem(clave, valor); } catch (e) {} };
+  const leer = (clave) => { try { return sessionStorage.getItem(clave); } catch (e) { return null; } };
+  const borrar = (clave) => { try { sessionStorage.removeItem(clave); } catch (e) {} };
+  const recordarConversacion = () => {
+    if (sesion) guardar("objetual_sesion", sesion);
+    if (mensajes.innerHTML.length < 300000) guardar("objetual_mensajes", mensajes.innerHTML);
+  };
+
+  const escapar = (t) => t.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const etiquetaEnlace = (u) => u.includes("/cart/") ? (u.includes("discount=") ? "Ir a pagar con descuento" : "Ir a pagar") : u.includes("/discount/") ? "Activar descuento en la tienda" : u.includes("/policies/") ? "ver la política completa" : u.includes("/pages/contact") ? "página de Contacto" : "ver en la tienda";
+  const esCanje = (u) => u.includes("/cart/") || u.includes("/discount/");
+  const enlazar = (t) => t.replace(/https?:\/\/[^\s)]+/g, (u) => `<a href="${u}" target="${destino}" rel="noopener"${esCanje(u) ? ' class="boton-canje"' : ""}>${etiquetaEnlace(u)}</a>`);
+
+  // Convierte las líneas de texto del chatbot en párrafos y viñetas
+  function lineasAHtml(lineas) {
+    let html = "", enLista = false;
+    for (const original of lineas) {
+      if (!original.trim()) continue;
+      const linea = enlazar(escapar(original.trim()));
+      const vineta = original.trim().startsWith("•");
+      if (vineta && !enLista) { html += "<ul>"; enLista = true; }
+      if (!vineta && enLista) { html += "</ul>"; enLista = false; }
+      if (vineta) { html += `<li>${linea.replace(/^•\s*/, "")}</li>`; continue; }
+      let clase = "";
+      if (/^(Total|Subtotal)/.test(original.trim())) clase = "destacado";
+      else if (/^Descuento/.test(original.trim())) clase = "descuento";
+      else if (/^\s{2}/.test(original) && html) clase = "sangria";
+      html += `<p${clase ? ` class="${clase}"` : ""}>${linea}</p>`;
+    }
+    return html + (enLista ? "</ul>" : "");
+  }
+
+  function agregarMensaje(quien, contenidoHtml) {
+    const fila = document.createElement("div");
+    fila.className = `mensaje mensaje--${quien}`;
+    fila.innerHTML = (quien === "bot" ? '<div class="avatar" aria-hidden="true">O</div>' : "") +
+      `<div class="mensaje__cuerpo">${contenidoHtml}</div>`;
+    mensajes.appendChild(fila);
+    fila.scrollIntoView({ behavior: "smooth", block: "end" });
+    return fila;
+  }
+
+  function tarjetaHtml(t) {
+    const insignia = t.stock === 0 ? "Agotado" : t.stock <= 3 ? (t.stock === 1 ? "Última unidad" : `Últimas ${t.stock}`) : "";
+    return `<article class="tarjeta">
+      <div class="tarjeta__imagen">
+        <img src="${escapar(t.imagen)}" alt="${escapar(t.nombre)}" loading="lazy"
+             onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'tarjeta__marcador',textContent:${escapar(JSON.stringify(t.categoria))}}))">
+        ${insignia ? `<span class="insignia">${insignia}</span>` : ""}
+      </div>
+      <div class="tarjeta__cuerpo">
+        <p class="tarjeta__nombre">${escapar(t.nombre)}</p>
+        <p class="tarjeta__precio">${t.precio}</p>
+        <div class="tarjeta__acciones">
+          <button class="boton boton--principal" type="button" data-agregar="${escapar(t.nombre)}" ${t.stock === 0 ? "disabled" : ""}>Agregar</button>
+          <a class="boton boton--secundario" href="${escapar(t.url)}" target="${destino}" rel="noopener" aria-label="Ver ${escapar(t.nombre)} en la tienda">Ver</a>
+        </div>
+      </div>
+    </article>`;
+  }
+
+  function mostrarRespuesta(r) {
+    let html = "";
+    const texto = lineasAHtml(r.burbuja || []);
+    if (texto) html += `<div class="burbuja">${texto}</div>`;
+    if (r.tarjetas && r.tarjetas.length) html += `<div class="tarjetas">${r.tarjetas.map(tarjetaHtml).join("")}</div>`;
+    agregarMensaje("bot", html || '<div class="burbuja"><p>Listo.</p></div>');
+    chips.innerHTML = (r.chips || []).map((c) => `<button class="chip" type="button">${escapar(c)}</button>`).join("");
+    pintarCarrito(r.carrito);
+  }
+
+  // ---------- Sincronización con el carrito de la tienda ----------
+  // Dentro de la tienda, la ventana avisa a la página qué hay en el carrito del chat, y la tienda lo copia
+  // a su propio carrito de Shopify. Solo se activa cuando la tienda responde que está escuchando
+  // (snippet "asistente-objetual"), así que fuera de la tienda todo funciona igual que antes.
+  let tiendaConectada = false, ultimoCarrito = null;
+  const dentroDeLaTienda = compacto && window.parent !== window;
+  function avisarTienda() {
+    if (!tiendaConectada || !ultimoCarrito || !sesion) return;
+    const items = ultimoCarrito.items.filter((i) => i.variante_id).map((i) => ({ id: String(i.variante_id), cantidad: i.cantidad }));
+    window.parent.postMessage({ tipo: "objetual-carrito", sesion, items }, "*");
+  }
+  if (dentroDeLaTienda) {
+    window.addEventListener("message", (e) => {
+      if (e.source !== window.parent || !e.data || e.data.tipo !== "objetual-tienda") return;
+      tiendaConectada = true;
+      avisarTienda();
+    });
+    // "Ir a pagar": con la tienda conectada, el carrito de la tienda ya tiene todo, así que se abre ese carrito
+    // (con el código de descuento, si corresponde) en vez de armar un carrito nuevo.
+    document.addEventListener("click", (e) => {
+      const a = e.target.closest && e.target.closest("a[href]");
+      if (!a || !tiendaConectada || !a.href.includes("/cart/")) return;
+      e.preventDefault();
+      let descuento = "";
+      try { descuento = new URL(a.href).searchParams.get("discount") || ""; } catch (err) {}
+      window.parent.postMessage({ tipo: "objetual-pagar", descuento }, "*");
+    });
+  }
+
+  function pintarCarrito(c) {
+    ultimoCarrito = c;
+    avisarTienda();
+    const contenido = $("contenido-carrito");
+    $("unidades").textContent = c.unidades ? `(${c.unidades})` : "";
+    $("contador").hidden = !c.unidades;
+    $("contador").textContent = c.unidades;
+    if (!c.items.length) {
+      contenido.innerHTML = '<p class="carrito__vacio">Aún no agregas productos. Pídeme una recomendación o toca “Agregar” en una tarjeta.</p>';
+      return;
+    }
+    contenido.innerHTML = `<ul class="carrito__lista">${c.items.map((i) => `
+      <li class="carrito__item">
+        <img class="carrito__miniatura" src="${escapar(i.imagen)}" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'carrito__miniatura'}))">
+        <p>${escapar(i.nombre)}<br><small>Cantidad: ${i.cantidad}</small></p>
+        <span>${i.precio}</span>
+      </li>`).join("")}</ul>
+      <div class="carrito__totales">
+        <div class="fila"><span>Subtotal</span><span>${c.subtotal}</span></div>
+        ${c.descuento_pct ? `<div class="fila fila--descuento"><span>Primera compra (${c.descuento_pct}%)</span><span>−${c.descuento}</span></div>` : ""}
+        <div class="fila fila--total"><span>Total</span><span>${c.total}</span></div>
+        <div class="fila fila--envio"><span>Envío</span><span>${c.envio}</span></div>
+        ${c.codigo ? `<span class="codigo">Código: ${escapar(c.codigo)}</span>` : ""}
+      </div>`;
+  }
+
+  async function llamar(ruta, cuerpo) {
+    const respuesta = await fetch(ruta, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(cuerpo) });
+    if (!respuesta.ok) throw new Error(respuesta.status);
+    return respuesta.json();
+  }
+
+  async function mandar(texto, etiqueta) {
+    texto = texto.trim();
+    if (!texto || ocupado) return;
+    ocupado = true; enviar.disabled = true;
+    agregarMensaje("cliente", `<div class="burbuja"><p>${escapar(etiqueta || texto)}</p></div>`);
+    entrada.value = "";
+    const espera = agregarMensaje("bot", '<div class="burbuja escribiendo" aria-label="Escribiendo"><span></span><span></span><span></span></div>');
+    try {
+      const [r] = await Promise.all([llamar("/api/mensaje", { sesion, mensaje: texto }), new Promise((ok) => setTimeout(ok, 350))]);
+      espera.remove();
+      if (r.sesion) sesion = r.sesion;
+      mostrarRespuesta(r);
+      recordarConversacion();
+    } catch (e) {
+      espera.remove();
+      agregarMensaje("bot", '<div class="burbuja"><p>No pude conectarme con el asistente. Inténtalo de nuevo en unos segundos.</p></div>');
+    } finally {
+      ocupado = false; enviar.disabled = false; entrada.focus();
+    }
+  }
+
+  async function iniciar(nueva) {
+    if (nueva) { borrar("objetual_sesion"); borrar("objetual_mensajes"); }
+    const anterior = leer("objetual_sesion"), historial = leer("objetual_mensajes");
+    mensajes.innerHTML = "";
+    // Si el servidor estaba dormido (plan gratuito), la primera respuesta puede tardar cerca de un minuto
+    const aviso = setTimeout(() => agregarMensaje("bot",
+      '<div class="burbuja aviso-despertar"><p>Despertando al asistente… puede tardar hasta un minuto la primera vez.</p></div>'), 3000);
+    try {
+      const r = await llamar("/api/inicio", { sesion: anterior });
+      clearTimeout(aviso);
+      mensajes.innerHTML = "";
+      sesion = r.sesion;
+      if (r.continuada && historial) {          // misma conversación: se restauran los mensajes
+        mensajes.innerHTML = historial;
+        chips.innerHTML = (r.chips || []).map((c) => `<button class="chip" type="button">${escapar(c)}</button>`).join("");
+        pintarCarrito(r.carrito);
+        mensajes.lastElementChild && mensajes.lastElementChild.scrollIntoView({ block: "end" });
+      } else {
+        mostrarRespuesta(r);
+      }
+      recordarConversacion();
+    } catch (e) {
+      clearTimeout(aviso);
+      agregarMensaje("bot", '<div class="burbuja"><p>No pude conectarme con el asistente. Recarga la página en unos segundos.</p></div>');
+    }
+  }
+
+  // Eventos
+  $("formulario").addEventListener("submit", (e) => { e.preventDefault(); mandar(entrada.value); });
+  chips.addEventListener("click", (e) => { const b = e.target.closest(".chip"); if (b) mandar(b.textContent); });
+  mensajes.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-agregar]");
+    if (b) mandar(`agrega ${b.dataset.agregar}`, `Agrega ${b.dataset.agregar}`);
+  });
+  $("reiniciar").addEventListener("click", () => iniciar(true));
+  const abrir = () => { $("carrito").classList.add("abierto"); $("velo").hidden = false; };
+  const cerrar = () => { $("carrito").classList.remove("abierto"); $("velo").hidden = true; };
+  $("abrir-carrito").addEventListener("click", abrir);
+  $("cerrar-carrito").addEventListener("click", cerrar);
+  $("velo").addEventListener("click", cerrar);
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") cerrar(); });
+
+  if (compacto) document.querySelectorAll('a[target="_blank"]').forEach((a) => { a.target = "_top"; });
+  iniciar(false);
+</script>
+</body>
+</html>

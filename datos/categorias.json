@@ -1,0 +1,38 @@
+{
+  "Sábanas": {
+    "coleccion": "sabanas",
+    "material": "100% algodón de 200 hilos. Suave, fresco y transpirable.",
+    "cuidados": "Lavar a máquina con agua tibia o fría. No usar blanqueador. Secar a baja temperatura o al aire libre.",
+    "medidas": null
+  },
+  "Plumones": {
+    "coleccion": "frontpage",
+    "material": "Cubierta 100% microfibra ultrasuave al tacto. Relleno térmico de microfibra de 300 g/m² (ligero, cálido y acolchado).",
+    "cuidados": "Lavar a máquina con agua fría en ciclo suave. Usar detergente líquido neutro. Secar a la sombra o en secadora a temperatura baja. No usar blanqueador.",
+    "medidas": null
+  },
+  "Cubrecamas": {
+    "coleccion": "cubrecamas",
+    "material": "100% microfibra matelaseada. Ligero, fresco y resistente para uso diario.",
+    "cuidados": "Lavar a máquina con agua fría en ciclo suave. No usar blanqueador. Secar a la sombra o a baja temperatura.",
+    "medidas": null
+  },
+  "Mantas": {
+    "coleccion": "mantas",
+    "material": "100% algodón tejido. Tacto ultrasuave y ligero.",
+    "cuidados": "Lavar a máquina con agua fría en ciclo delicado. Secar extendido a la sombra.",
+    "medidas": "130 × 170 cm (ideal para pie de cama o sofá)"
+  },
+  "Cojines": {
+    "coleccion": "juego-de-cojines",
+    "material": "Funda 100% algodón. Relleno de microfibra.",
+    "cuidados": "Retirar la funda antes de lavar. Lavar a máquina con agua fría en ciclo delicado.",
+    "medidas": "45 × 45 cm (incluye set de 2 fundas y rellenos)"
+  },
+  "Pieceras": {
+    "coleccion": "piecera",
+    "material": "100% algodón tejido a telar. Textura suave con terminación en flecos decorativos.",
+    "cuidados": "Lavar a máquina en ciclo delicado con agua fría o a mano. No usar secadora. Secar extendido a la sombra para preservar los flecos.",
+    "medidas": null
+  }
+}

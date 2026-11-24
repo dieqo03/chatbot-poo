@@ -1,0 +1,23 @@
+[
+  {
+    "correo": "cliente.nuevo@prueba.cl",
+    "nombre": "Cliente Nuevo",
+    "pedidos": 0
+  },
+  {
+    "correo": "cliente.frecuente@prueba.cl",
+    "nombre": "Cliente Frecuente",
+    "pedidos": 3
+  },
+  {
+    "correo": "cliente.unpedido@prueba.cl",
+    "nombre": "Cliente Un Pedido",
+    "pedidos": 1
+  },
+  {
+    "correo": "cliente.repetido@prueba.cl",
+    "nombre": "Cliente que ya usó el código",
+    "pedidos": 0,
+    "uso_codigo": true
+  }
+]

@@ -1,0 +1,1528 @@
+[
+  {
+    "nombre": "Cubrecama azul marino",
+    "handle": "cubrecama-azul-marino",
+    "categoria": "Cubrecamas",
+    "precio": 13990,
+    "stock": 40,
+    "descripcion": "Sobriedad y confort en una pieza versátil que le da un toque impecable a tu habitación.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/cubrecama-azul-marino",
+    "temporadas": [
+      "otono",
+      "primavera"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/cubrecama-azul-marino.png?v=1791245328&width=480",
+    "variante_id": "50601056731391",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 13990,
+        "stock": 10,
+        "variante_id": "50601056731391"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 16990,
+        "stock": 10,
+        "variante_id": "51186322505983"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 20990,
+        "stock": 10,
+        "variante_id": "51186322538751"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 22990,
+        "stock": 10,
+        "variante_id": "51186322571519"
+      }
+    ],
+    "destacado": true
+  },
+  {
+    "nombre": "Cubrecama blanco invernal",
+    "handle": "cubrecama-blanco-invernal",
+    "categoria": "Cubrecamas",
+    "precio": 11990,
+    "stock": 40,
+    "descripcion": "Pureza y luminosidad absolutas, diseñadas para ampliar visualmente tu espacio de descanso.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/cubrecama-blanco-invernal",
+    "temporadas": [
+      "invierno",
+      "otono"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/cubrecama-blanco-invernal-en-un-dormitorio-acogedor.png?v=1791243728&width=480",
+    "variante_id": "50600969470207",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 11990,
+        "stock": 10,
+        "variante_id": "50600969470207"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 14990,
+        "stock": 10,
+        "variante_id": "51186321326335"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 18990,
+        "stock": 10,
+        "variante_id": "51186321359103"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 20990,
+        "stock": 10,
+        "variante_id": "51186321391871"
+      }
+    ],
+    "destacado": false
+  },
+  {
+    "nombre": "Cubrecama lavanda",
+    "handle": "cubrecama-lavanda",
+    "categoria": "Cubrecamas",
+    "precio": 11990,
+    "stock": 40,
+    "descripcion": "Frescura y delicadeza para vestir tu cama con un color relajante que invita al descanso profundo.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/cubrecama-lavanda",
+    "temporadas": [
+      "primavera",
+      "verano"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/cubrecama-lavanda.png?v=1791245428&width=480",
+    "variante_id": "50601057714431",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 11990,
+        "stock": 10,
+        "variante_id": "50601057714431"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 14990,
+        "stock": 10,
+        "variante_id": "51186256543999"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 18990,
+        "stock": 10,
+        "variante_id": "51186256576767"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 20990,
+        "stock": 10,
+        "variante_id": "51186256609535"
+      }
+    ],
+    "destacado": false
+  },
+  {
+    "nombre": "Cubrecama rosa empolvado",
+    "handle": "cubrecama-rosa-empolvado",
+    "categoria": "Cubrecamas",
+    "precio": 12990,
+    "stock": 40,
+    "descripcion": "Suavidad visual y una caída ligera para crear un ambiente romántico y tranquilo durante el día.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/cubrecama-rosa-empolvado",
+    "temporadas": [
+      "primavera",
+      "verano"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/cubrecama-rosa-empolvado.png?v=1791245286&width=480",
+    "variante_id": "50601055387903",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 12990,
+        "stock": 10,
+        "variante_id": "50601055387903"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 15990,
+        "stock": 10,
+        "variante_id": "51186322407679"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 19990,
+        "stock": 10,
+        "variante_id": "51186322440447"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 21990,
+        "stock": 10,
+        "variante_id": "51186322473215"
+      }
+    ],
+    "destacado": true
+  },
+  {
+    "nombre": "Cubrecama terracota",
+    "handle": "cubrecama-terracota",
+    "categoria": "Cubrecamas",
+    "precio": 12990,
+    "stock": 40,
+    "descripcion": "Textura ligera en tonos tierra, perfecta para darle una estética natural y acogedora a tu hogar.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/cubrecama-terracota",
+    "temporadas": [
+      "otono",
+      "primavera"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/cubrecama-terracota.png?v=1791245374&width=480",
+    "variante_id": "50601057124607",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 12990,
+        "stock": 10,
+        "variante_id": "50601057124607"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 15990,
+        "stock": 10,
+        "variante_id": "51186322604287"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 19990,
+        "stock": 10,
+        "variante_id": "51186322637055"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 21990,
+        "stock": 10,
+        "variante_id": "51186322669823"
+      }
+    ],
+    "destacado": false
+  },
+  {
+    "nombre": "Juego de cojines color lavanda, gris perla y crema.",
+    "handle": "juego-de-cojines-color-lavanda-gris-perla-y-crema",
+    "categoria": "Cojines",
+    "precio": 9990,
+    "stock": 10,
+    "descripcion": "Un juego de cojines de tonos delicados, con diseños de abanicos y texturas que aportan un toque acogedor y elegante a tu espacio.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/juego-de-cojines-color-lavanda-gris-perla-y-crema",
+    "temporadas": [
+      "primavera",
+      "verano"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/juego-de-cojines-lavanda-gris-perla-y-crema.png?v=1791926783&width=480",
+    "variante_id": "50654803099903",
+    "tallas": [],
+    "destacado": false
+  },
+  {
+    "nombre": "Juego de cojines color verde oliva y mostaza",
+    "handle": "juego-de-cojines-color-verde-oliva-y-mostaza",
+    "categoria": "Cojines",
+    "precio": 8490,
+    "stock": 10,
+    "descripcion": "El contraste de colores orgánicos perfecto para renovar de forma rápida y moderna la personalidad de tu sala.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/juego-de-cojines-color-verde-oliva-y-mostaza",
+    "temporadas": [
+      "invierno",
+      "otono"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/cojines-verde-oliva-y-mostaza_04fdd6c8-ec5e-4440-8935-6b1a222c6ec5.png?v=1791243419&width=480",
+    "variante_id": "50600958361855",
+    "tallas": [],
+    "destacado": true
+  },
+  {
+    "nombre": "Juego de Cojines Ondas Burdeos",
+    "handle": "juego-de-cojines-ondas-burdeos",
+    "categoria": "Cojines",
+    "precio": 9490,
+    "stock": 10,
+    "descripcion": "Contiene un bordado de ondas y la combinación de burdeos, rosa empolvado y arena.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/juego-de-cojines-ondas-burdeos",
+    "temporadas": [
+      "invierno",
+      "otono"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/juego-de-cojines-burdeos-rosa-empolvado-y-arena.png?v=1791924962&width=480",
+    "variante_id": "50654755553535",
+    "tallas": [],
+    "destacado": false
+  },
+  {
+    "nombre": "Juego de Cojines Rombos Denim",
+    "handle": "juego-de-cojines-rombos-denim",
+    "categoria": "Cojines",
+    "precio": 9490,
+    "stock": 10,
+    "descripcion": "Contiene un color azul denim, caramelo y marfil y un diseño de rombos que combina los tres tonos.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/juego-de-cojines-rombos-denim",
+    "temporadas": [
+      "invierno",
+      "otono",
+      "primavera",
+      "verano"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/juego-de-cojines-denim-caramelo-y-marfil.png?v=1791925293&width=480",
+    "variante_id": "50654762172671",
+    "tallas": [],
+    "destacado": false
+  },
+  {
+    "nombre": "Juego de cojines terracota",
+    "handle": "juego-de-cojines-terracota",
+    "categoria": "Cojines",
+    "precio": 8990,
+    "stock": 10,
+    "descripcion": "Posee unas tonalidades de color crema y verde salvia, con texturas y un diseño botánico.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/juego-de-cojines-terracota",
+    "temporadas": [
+      "invierno",
+      "otono"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/juego-de-cojines-terracota-crema-y-verde-salvia.png?v=1791924276&width=480",
+    "variante_id": "50654740250879",
+    "tallas": [],
+    "destacado": false
+  },
+  {
+    "nombre": "Manta azul profundo",
+    "handle": "manta-azul-profundo",
+    "categoria": "Mantas",
+    "precio": 10990,
+    "stock": 10,
+    "descripcion": "Contiene un diseño de rombos en crema y flecos.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/manta-azul-profundo",
+    "temporadas": [
+      "invierno",
+      "otono"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/manta-azul-profundo-con-rombos-crema.png?v=1791928804&width=480",
+    "variante_id": "50654907138303",
+    "tallas": [],
+    "destacado": false
+  },
+  {
+    "nombre": "Manta Cuadros Burdeos",
+    "handle": "manta-cuadros-burdeos",
+    "categoria": "Mantas",
+    "precio": 10990,
+    "stock": 10,
+    "descripcion": "Contiene un diseño de color burdeo con cuadros en rosa empolvado y crema.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/manta-cuadros-burdeos",
+    "temporadas": [
+      "invierno",
+      "otono"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/manta-de-cuadros-burdeos-rosa-empolvado-y-crema.png?v=1791937033&width=480",
+    "variante_id": "50655208800511",
+    "tallas": [],
+    "destacado": false
+  },
+  {
+    "nombre": "Manta gris Perla",
+    "handle": "manta-gris-perla",
+    "categoria": "Mantas",
+    "precio": 9990,
+    "stock": 10,
+    "descripcion": "El complemento ultrasuave ideal para acompañar tus tardes de lectura en el sofá o al pie de la cama.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/manta-gris-perla",
+    "temporadas": [
+      "invierno",
+      "otono"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/manta-gris-perla-sobre-un-sof_ff497a4a-8eee-4a5f-9ebe-ee2e6ee54360.png?v=1791243481&width=480",
+    "variante_id": "50600959279359",
+    "tallas": [],
+    "destacado": false
+  },
+  {
+    "nombre": "Manta Ondas Arena",
+    "handle": "manta-ondas-arena",
+    "categoria": "Mantas",
+    "precio": 11990,
+    "stock": 10,
+    "descripcion": "Contiene un diseño de ondas terracota y azul pizarra.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/manta-ondas-arena",
+    "temporadas": [
+      "invierno",
+      "otono"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/manta-arena-con-ondas-terracota-y-azul-pizarra.png?v=1791937288&width=480",
+    "variante_id": "50655226462463",
+    "tallas": [],
+    "destacado": true
+  },
+  {
+    "nombre": "Manta verde eucalipto",
+    "handle": "manta-verde-eucalipto",
+    "categoria": "Mantas",
+    "precio": 11490,
+    "stock": 10,
+    "descripcion": "Posee un diseño de hojas en marfil y flecos.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/manta-verde-eucalipto",
+    "temporadas": [
+      "invierno",
+      "otono"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/manta-verde-eucalipto-desde-la-derecha.png?v=1791930519&width=480",
+    "variante_id": "50655101288703",
+    "tallas": [],
+    "destacado": false
+  },
+  {
+    "nombre": "Piecera azul índigo",
+    "handle": "piecera-azul-indigo-con-motivos-botanicos-en-crema",
+    "categoria": "Pieceras",
+    "precio": 9490,
+    "stock": 40,
+    "descripcion": "Contiene unos detallados diseños botánicos en crema.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/piecera-azul-indigo-con-motivos-botanicos-en-crema",
+    "temporadas": [
+      "primavera",
+      "verano"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/piecera-ndigo-con-motivos-bot-nicos-crema.png?v=1791501302&width=480",
+    "variante_id": "50622194188543",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 9490,
+        "stock": 10,
+        "variante_id": "50622194188543"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 11490,
+        "stock": 10,
+        "variante_id": "51186323292415"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 13490,
+        "stock": 10,
+        "variante_id": "51186323325183"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 14490,
+        "stock": 10,
+        "variante_id": "51186323357951"
+      }
+    ],
+    "destacado": false
+  },
+  {
+    "nombre": "Piecera color ciruela",
+    "handle": "piecera-color-ciruela",
+    "categoria": "Pieceras",
+    "precio": 9490,
+    "stock": 40,
+    "descripcion": "Esta piecera contiene un diseño floral en crema y rosa suave.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/piecera-color-ciruela",
+    "temporadas": [
+      "primavera",
+      "verano"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/piecera-ciruela-con-flores-crema-y-rosa-suave.png?v=1791501699&width=480",
+    "variante_id": "50622208901375",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 9490,
+        "stock": 10,
+        "variante_id": "50622208901375"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 11490,
+        "stock": 10,
+        "variante_id": "51186323390719"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 13490,
+        "stock": 10,
+        "variante_id": "51186323423487"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 14490,
+        "stock": 10,
+        "variante_id": "51186323456255"
+      }
+    ],
+    "destacado": false
+  },
+  {
+    "nombre": "Piecera de estilo Bohemio",
+    "handle": "piecera-de-estilo-bohemio",
+    "categoria": "Pieceras",
+    "precio": 9990,
+    "stock": 40,
+    "descripcion": "Piecera de estilo bohemio que incluye colores terracota, crema y mostaza.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/piecera-de-estilo-bohemio",
+    "temporadas": [
+      "invierno",
+      "otono"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/piecera-en-formato-cuadrado-de-frente.png?v=1791341628&width=480",
+    "variante_id": "50607602401535",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 9990,
+        "stock": 10,
+        "variante_id": "50607602401535"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 11990,
+        "stock": 10,
+        "variante_id": "51186323095807"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 13990,
+        "stock": 10,
+        "variante_id": "51186323128575"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 14990,
+        "stock": 10,
+        "variante_id": "51186323161343"
+      }
+    ],
+    "destacado": true
+  },
+  {
+    "nombre": "Piecera mostaza",
+    "handle": "piecera-mostaza",
+    "categoria": "Pieceras",
+    "precio": 8490,
+    "stock": 40,
+    "descripcion": "Contiene un diseño de espiga en crema y flecos.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/piecera-mostaza",
+    "temporadas": [
+      "invierno",
+      "otono"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/piecera-mostaza-con-dise-o-de-espiga-crema.png?v=1791501931&width=480",
+    "variante_id": "50622225481983",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 8490,
+        "stock": 10,
+        "variante_id": "50622225481983"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 10490,
+        "stock": 10,
+        "variante_id": "51186323489023"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 12490,
+        "stock": 10,
+        "variante_id": "51186323521791"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 13490,
+        "stock": 10,
+        "variante_id": "51186323554559"
+      }
+    ],
+    "destacado": false
+  },
+  {
+    "nombre": "Piecera verde bosque",
+    "handle": "piecera-verde-bosque",
+    "categoria": "Pieceras",
+    "precio": 7990,
+    "stock": 40,
+    "descripcion": "Contiene un diseño de cuadros en crema y beige.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/piecera-verde-bosque",
+    "temporadas": [
+      "invierno",
+      "otono"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/piecera-de-cuadros-verde-bosque-crema-y-beige.png?v=1791503302&width=480",
+    "variante_id": "50622230823167",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 7990,
+        "stock": 10,
+        "variante_id": "50622230823167"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 9990,
+        "stock": 10,
+        "variante_id": "51186323587327"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 11990,
+        "stock": 10,
+        "variante_id": "51186323620095"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 12990,
+        "stock": 10,
+        "variante_id": "51186323652863"
+      }
+    ],
+    "destacado": false
+  },
+  {
+    "nombre": "Piecera Verde Petróleo a Rayas",
+    "handle": "piecera-verde-petroleo-a-rayas",
+    "categoria": "Pieceras",
+    "precio": 8990,
+    "stock": 40,
+    "descripcion": "Es un diseño de franjas con detalles ocre y flecos, de estilo cálido y natural.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/piecera-verde-petroleo-a-rayas",
+    "temporadas": [
+      "invierno",
+      "otono"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/piecera-verde-petr-leo-con-franjas-crema.png?v=1791340202&width=480",
+    "variante_id": "50607698379007",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 8990,
+        "stock": 10,
+        "variante_id": "50607698379007"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 10990,
+        "stock": 10,
+        "variante_id": "51186323194111"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 12990,
+        "stock": 10,
+        "variante_id": "51186323226879"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 13990,
+        "stock": 10,
+        "variante_id": "51186323259647"
+      }
+    ],
+    "destacado": false
+  },
+  {
+    "nombre": "Plumón Color Arena",
+    "handle": "plumon-color-arena",
+    "categoria": "Plumones",
+    "precio": 14990,
+    "stock": 40,
+    "descripcion": "Un tono neutro y sereno que aporta calidez y combina perfectamente con cualquier decoración.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/plumon-color-arena",
+    "temporadas": [
+      "invierno",
+      "otono"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/vista-frontal-amplia-del-dormitorio_1.png?v=1791320917&width=480",
+    "variante_id": "50601466921215",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 14990,
+        "stock": 10,
+        "variante_id": "50601466921215"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 17990,
+        "stock": 10,
+        "variante_id": "51186322997503"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 21990,
+        "stock": 10,
+        "variante_id": "51186323030271"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 24990,
+        "stock": 10,
+        "variante_id": "51186323063039"
+      }
+    ],
+    "destacado": true
+  },
+  {
+    "nombre": "Plumón Color Azul Petróleo",
+    "handle": "plumon-azul-petroleo",
+    "categoria": "Plumones",
+    "precio": 15990,
+    "stock": 40,
+    "descripcion": "Elegancia profunda y confort inigualable, ideal para crear un ambiente sofisticado.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/plumon-azul-petroleo",
+    "temporadas": [
+      "invierno",
+      "otono"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/plum-n-azul-petr-leo_f23b17da-1170-4e97-8ce1-18814a9091b6.png?v=1791246424&width=480",
+    "variante_id": "50601463546111",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 15990,
+        "stock": 10,
+        "variante_id": "50601463546111"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 18990,
+        "stock": 10,
+        "variante_id": "51186322800895"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 22990,
+        "stock": 10,
+        "variante_id": "51186322833663"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 25990,
+        "stock": 10,
+        "variante_id": "51186322866431"
+      }
+    ],
+    "destacado": false
+  },
+  {
+    "nombre": "Plumón Color Burdeo",
+    "handle": "plumon-burdeo",
+    "categoria": "Plumones",
+    "precio": 15990,
+    "stock": 0,
+    "descripcion": "Un clásico intenso que transforma tu cama en el refugio perfecto para las noches frías.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/plumon-burdeo",
+    "temporadas": [
+      "invierno",
+      "otono"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/plum-n-burdeos_2ed75bee-fb6a-41e4-9f0c-b1c584e4c891.png?v=1791246359&width=480",
+    "variante_id": "50601461678335",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 15990,
+        "stock": 0,
+        "variante_id": "50601461678335"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 18990,
+        "stock": 0,
+        "variante_id": "51186322702591"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 22990,
+        "stock": 0,
+        "variante_id": "51186322735359"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 25990,
+        "stock": 0,
+        "variante_id": "51186322768127"
+      }
+    ],
+    "destacado": false
+  },
+  {
+    "nombre": "Plumón Color Chocolate",
+    "handle": "plumon-color-chocolate",
+    "categoria": "Plumones",
+    "precio": 14990,
+    "stock": 40,
+    "descripcion": "Un tono chocolate profundo y acogedor que envuelve tu cama en calidez durante las noches más frías.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/plumon-color-chocolate",
+    "temporadas": [
+      "invierno",
+      "otono"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/plum-n-chocolate-vista-frontal-amplia.png?v=1795304917&width=480",
+    "variante_id": "51182992752895",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 14990,
+        "stock": 10,
+        "variante_id": "51182992752895"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 17990,
+        "stock": 10,
+        "variante_id": "51186329780479"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 21990,
+        "stock": 10,
+        "variante_id": "51186329813247"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 24990,
+        "stock": 10,
+        "variante_id": "51186329846015"
+      }
+    ],
+    "destacado": false
+  },
+  {
+    "nombre": "Plumón Color Coral",
+    "handle": "plumon-coral",
+    "categoria": "Plumones",
+    "precio": 14990,
+    "stock": 40,
+    "descripcion": "Añade un toque vibrante y lleno de energía a tu dormitorio con este cobertor suave y cálido.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/plumon-coral",
+    "temporadas": [
+      "invierno",
+      "otono"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/plum-n-coral_b94cc845-1dd1-4c01-ba24-f0409d7be8f5.png?v=1791246467&width=480",
+    "variante_id": "50601465839871",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 14990,
+        "stock": 10,
+        "variante_id": "50601465839871"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 17990,
+        "stock": 10,
+        "variante_id": "51186322899199"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 21990,
+        "stock": 10,
+        "variante_id": "51186322931967"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 24990,
+        "stock": 10,
+        "variante_id": "51186322964735"
+      }
+    ],
+    "destacado": false
+  },
+  {
+    "nombre": "Plumón Color Gris",
+    "handle": "plumon-color-gris",
+    "categoria": "Plumones",
+    "precio": 14990,
+    "stock": 40,
+    "descripcion": "Un gris sereno y atemporal que combina con cualquier estilo y le da a tu cama un aire moderno y equilibrado.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/plumon-color-gris",
+    "temporadas": [
+      "invierno",
+      "otono"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/plum-n-gris-topo-vista-frontal-amplia.png?v=1795305091&width=480",
+    "variante_id": "51183498690815",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 14990,
+        "stock": 10,
+        "variante_id": "51183498690815"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 17990,
+        "stock": 10,
+        "variante_id": "51186329878783"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 21990,
+        "stock": 10,
+        "variante_id": "51186329911551"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 24990,
+        "stock": 10,
+        "variante_id": "51186329944319"
+      }
+    ],
+    "destacado": false
+  },
+  {
+    "nombre": "Plumón Color Terracota",
+    "handle": "plumon-terracota",
+    "categoria": "Plumones",
+    "precio": 14990,
+    "stock": 40,
+    "descripcion": "Calidez rústica y abrigo envolvente que conecta tu espacio con los tonos de la naturaleza.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/plumon-terracota",
+    "temporadas": [
+      "invierno",
+      "otono"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/plum-n-terracota-en-un-dormitorio_8bfe1af7-9bf2-4f86-a69a-cccb5a4e12ed.png?v=1791243324&width=480",
+    "variante_id": "50600956854527",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 14990,
+        "stock": 10,
+        "variante_id": "50600956854527"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 17990,
+        "stock": 10,
+        "variante_id": "51186321228031"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 21990,
+        "stock": 10,
+        "variante_id": "51186321260799"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 24990,
+        "stock": 10,
+        "variante_id": "51186321293567"
+      }
+    ],
+    "destacado": false
+  },
+  {
+    "nombre": "Plumón Color Verde Musgo",
+    "handle": "plumon-color-verde-musgo",
+    "categoria": "Plumones",
+    "precio": 14990,
+    "stock": 40,
+    "descripcion": "Abrigo envolvente en verde musgo, un tono inspirado en el bosque que llena tu dormitorio de calma y armonía natural.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/plumon-color-verde-musgo",
+    "temporadas": [
+      "invierno",
+      "otono"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/plum-n-verde-musgo-vista-frontal-amplia.png?v=1795304553&width=480",
+    "variante_id": "51180382585087",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 14990,
+        "stock": 10,
+        "variante_id": "51180382585087"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 17990,
+        "stock": 10,
+        "variante_id": "51186329682175"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 21990,
+        "stock": 10,
+        "variante_id": "51186329714943"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 24990,
+        "stock": 10,
+        "variante_id": "51186329747711"
+      }
+    ],
+    "destacado": false
+  },
+  {
+    "nombre": "Sábanas Azul Marino",
+    "handle": "sabanas-azul-marino",
+    "categoria": "Sábanas",
+    "precio": 11990,
+    "stock": 40,
+    "descripcion": "Sábanas azul marino que aportan elegancia y profundidad a tu dormitorio, ideales para combinar con tonos claros y madera natural.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/sabanas-azul-marino",
+    "temporadas": [
+      "invierno",
+      "otono",
+      "primavera",
+      "verano"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/s-banas-azul-marino-lateral-derecha.png?v=1792692172&width=480",
+    "variante_id": "50751953895679",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 11990,
+        "stock": 10,
+        "variante_id": "50751953895679"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 13990,
+        "stock": 10,
+        "variante_id": "51186326470911"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 16990,
+        "stock": 10,
+        "variante_id": "51186326503679"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 18990,
+        "stock": 10,
+        "variante_id": "51186326536447"
+      }
+    ],
+    "destacado": false
+  },
+  {
+    "nombre": "Sábanas azul suave",
+    "handle": "sabanas-azul-suave",
+    "categoria": "Sábanas",
+    "precio": 10990,
+    "stock": 40,
+    "descripcion": "Un azul suave y fresco que trae la calma del cielo a tu dormitorio, con una tela transpirable y tersa al tacto.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/sabanas-azul-suave",
+    "temporadas": [
+      "invierno",
+      "otono",
+      "primavera",
+      "verano"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/7e4b1263-106f-4027-b917-aa81d1bbfa85.png?v=1791242864&width=480",
+    "variante_id": "50600939946239",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 10990,
+        "stock": 10,
+        "variante_id": "50600939946239"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 12990,
+        "stock": 10,
+        "variante_id": "51186321129727"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 15990,
+        "stock": 10,
+        "variante_id": "51186321162495"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 17990,
+        "stock": 10,
+        "variante_id": "51186321195263"
+      }
+    ],
+    "destacado": false
+  },
+  {
+    "nombre": "Sábanas beige arena",
+    "handle": "sabanas-azul-suave-copy",
+    "categoria": "Sábanas",
+    "precio": 9990,
+    "stock": 40,
+    "descripcion": "Un beige arena cálido y natural que combina con madera y tonos tierra para un descanso sereno y acogedor.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/sabanas-azul-suave-copy",
+    "temporadas": [
+      "invierno",
+      "otono",
+      "primavera",
+      "verano"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/s-banas-beige-arena-vista-2.png?v=1792031784&width=480",
+    "variante_id": "50668015386879",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 9990,
+        "stock": 10,
+        "variante_id": "50668015386879"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 11990,
+        "stock": 10,
+        "variante_id": "51186325782783"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 14990,
+        "stock": 10,
+        "variante_id": "51186325815551"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 16990,
+        "stock": 10,
+        "variante_id": "51186325848319"
+      }
+    ],
+    "destacado": false
+  },
+  {
+    "nombre": "Sábanas blanco puro",
+    "handle": "sabanas-blanco-puro",
+    "categoria": "Sábanas",
+    "precio": 9990,
+    "stock": 40,
+    "descripcion": "Blanco puro y luminoso que le da a tu cama una sensación de hotel: limpia, fresca y fácil de combinar.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/sabanas-blanco-puro",
+    "temporadas": [
+      "invierno",
+      "otono",
+      "primavera",
+      "verano"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/s-banas-blanco-puro-vista-frontal.png?v=1792032357&width=480",
+    "variante_id": "50668040552703",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 9990,
+        "stock": 10,
+        "variante_id": "50668040552703"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 11990,
+        "stock": 10,
+        "variante_id": "51186325881087"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 14990,
+        "stock": 10,
+        "variante_id": "51186325913855"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 16990,
+        "stock": 10,
+        "variante_id": "51186325946623"
+      }
+    ],
+    "destacado": true
+  },
+  {
+    "nombre": "Sábanas gris perla",
+    "handle": "sabanas-gris-perla",
+    "categoria": "Sábanas",
+    "precio": 9990,
+    "stock": 0,
+    "descripcion": "Un gris perla elegante y discreto que equilibra tonos claros y oscuros, ideal para un dormitorio moderno.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/sabanas-gris-perla",
+    "temporadas": [
+      "invierno",
+      "otono",
+      "primavera",
+      "verano"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/s-banas-gris-perla-vista-cercana.png?v=1792032494&width=480",
+    "variante_id": "50668043534591",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 9990,
+        "stock": 0,
+        "variante_id": "50668043534591"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 11990,
+        "stock": 0,
+        "variante_id": "51186325979391"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 14990,
+        "stock": 0,
+        "variante_id": "51186326012159"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 16990,
+        "stock": 0,
+        "variante_id": "51186326044927"
+      }
+    ],
+    "destacado": false
+  },
+  {
+    "nombre": "Sábanas naranja",
+    "handle": "sabanas-naranja",
+    "categoria": "Sábanas",
+    "precio": 10990,
+    "stock": 40,
+    "descripcion": "Dale calidez y energía a tu dormitorio con estas sábanas naranjas, un toque de color que combina con tonos neutros y madera para crear un ambiente acogedor.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/sabanas-naranja",
+    "temporadas": [
+      "invierno",
+      "otono",
+      "primavera",
+      "verano"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/s-banas-naranjas-vista-cercana.png?v=1792690961&width=480",
+    "variante_id": "50751932301567",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 10990,
+        "stock": 10,
+        "variante_id": "50751932301567"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 12990,
+        "stock": 10,
+        "variante_id": "51186326274303"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 15990,
+        "stock": 10,
+        "variante_id": "51186326307071"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 17990,
+        "stock": 10,
+        "variante_id": "51186326339839"
+      }
+    ],
+    "destacado": false
+  },
+  {
+    "nombre": "Sábanas Negras",
+    "handle": "sabanas-negras",
+    "categoria": "Sábanas",
+    "precio": 11990,
+    "stock": 40,
+    "descripcion": "Sábanas negras de carácter sofisticado que dan profundidad y contraste a tu dormitorio, con un tacto suave y terso.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/sabanas-negras",
+    "temporadas": [
+      "invierno",
+      "otono",
+      "primavera",
+      "verano"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/s-banas-negras-vista-cercana.png?v=1792032892&width=480",
+    "variante_id": "50668060016895",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 11990,
+        "stock": 10,
+        "variante_id": "50668060016895"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 13990,
+        "stock": 10,
+        "variante_id": "51186326175999"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 16990,
+        "stock": 10,
+        "variante_id": "51186326208767"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 18990,
+        "stock": 10,
+        "variante_id": "51186326241535"
+      }
+    ],
+    "destacado": true
+  },
+  {
+    "nombre": "Sábanas Púrpura",
+    "handle": "sabanas-morada",
+    "categoria": "Sábanas",
+    "precio": 11990,
+    "stock": 40,
+    "descripcion": "Sábanas púrpura que llenan tu dormitorio de personalidad y elegancia, con un tono profundo que destaca entre colores claros y madera natural.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/sabanas-morada",
+    "temporadas": [
+      "invierno",
+      "otono",
+      "primavera",
+      "verano"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/s-banas-p-rpura-toma-lateral-izquierda.png?v=1792692030&width=480",
+    "variante_id": "50751962251519",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 11990,
+        "stock": 10,
+        "variante_id": "50751962251519"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 13990,
+        "stock": 10,
+        "variante_id": "51186326569215"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 16990,
+        "stock": 10,
+        "variante_id": "51186326601983"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 18990,
+        "stock": 10,
+        "variante_id": "51186326634751"
+      }
+    ],
+    "destacado": false
+  },
+  {
+    "nombre": "Sábanas rosa",
+    "handle": "sabanas-rosa",
+    "categoria": "Sábanas",
+    "precio": 10990,
+    "stock": 40,
+    "descripcion": "Sábanas rosas que aportan un toque delicado y romántico a tu dormitorio, perfectas para combinar con tonos claros y crear un ambiente acogedor.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/sabanas-rosa",
+    "temporadas": [
+      "invierno",
+      "otono",
+      "primavera",
+      "verano"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/s-banas-rosas-lateral-izquierda.png?v=1792692213&width=480",
+    "variante_id": "50751940460799",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 10990,
+        "stock": 10,
+        "variante_id": "50751940460799"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 12990,
+        "stock": 10,
+        "variante_id": "51186326372607"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 15990,
+        "stock": 10,
+        "variante_id": "51186326405375"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 17990,
+        "stock": 10,
+        "variante_id": "51186326438143"
+      }
+    ],
+    "destacado": false
+  },
+  {
+    "nombre": "Sábanas verde salvia",
+    "handle": "sabanas-verde-salvia",
+    "categoria": "Sábanas",
+    "precio": 10990,
+    "stock": 40,
+    "descripcion": "Verde salvia suave y natural que llena tu dormitorio de frescura y combina con plantas y fibras naturales.",
+    "url": "https://qk1nt0-pt.myshopify.com/products/sabanas-verde-salvia",
+    "temporadas": [
+      "invierno",
+      "otono",
+      "primavera",
+      "verano"
+    ],
+    "imagen": "https://cdn.shopify.com/s/files/1/0836/9412/5311/files/s-banas-verde-salvia-vista-frontal.png?v=1792032758&width=480",
+    "variante_id": "50668048777471",
+    "tallas": [
+      {
+        "talla": "1,5 plazas",
+        "medida": "105 × 200 cm",
+        "precio": 10990,
+        "stock": 10,
+        "variante_id": "50668048777471"
+      },
+      {
+        "talla": "2 plazas",
+        "medida": "150 × 200 cm",
+        "precio": 12990,
+        "stock": 10,
+        "variante_id": "51186326077695"
+      },
+      {
+        "talla": "King",
+        "medida": "180 × 200 cm",
+        "precio": 15990,
+        "stock": 10,
+        "variante_id": "51186326110463"
+      },
+      {
+        "talla": "Super King",
+        "medida": "200 × 200 cm",
+        "precio": 17990,
+        "stock": 10,
+        "variante_id": "51186326143231"
+      }
+    ],
+    "destacado": false
+  }
+]

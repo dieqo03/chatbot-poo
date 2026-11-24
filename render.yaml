@@ -1,0 +1,27 @@
+# Plantilla de Render para la versión POO.
+# 1) Copia este archivo a la RAÍZ de TU repositorio y cámbiale el nombre a: render.yaml
+# 2) Sigue GUIA_COMPANEROS.md (paso "Publicar en Render").
+services:
+  - type: web
+    name: objetual-chatbot-poo
+    runtime: python
+    plan: free
+    region: oregon
+    buildCommand: pip install -r requirements.txt
+    startCommand: python servidor_poo.py
+    healthCheckPath: /salud
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: SHOPIFY_TIENDA
+        value: qk1nt0-pt.myshopify.com
+      # OPCIONAL (stock y clientes en vivo). Sin estas dos variables el chatbot funciona igual con
+      # datos/productos.json y datos/clientes_prueba.json. Si las quieren, Manuel las escribe en el
+      # panel de Render (Environment); NUNCA se envían por chat ni se suben a GitHub.
+      # - key: SHOPIFY_CLIENT_ID
+      #   sync: false
+      # - key: SHOPIFY_CLIENT_SECRET
+      #   sync: false
